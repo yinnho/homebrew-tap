@@ -1,28 +1,28 @@
 class Diting < Formula
   desc "Single-binary Rust + V8 information engine for AI agents (no Chromium)"
   homepage "https://diting.aginx.net/"
-  version "0.15.0"
+  version "0.16.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/yinnho/diting/releases/download/v0.15.0/diting-0.15.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d0792274380325fc82fbc93e261bbc09f15093a463909754239670916eaacb5e"
+      url "https://github.com/yinnho/diting/releases/download/v0.16.0/diting-0.16.0-aarch64-apple-darwin.tar.gz"
+      sha256 "5ae357acfc3edb86023bf18c06e3d4e01ac573da7e7b87c02b8b59cdfdfc7e67"
     end
     on_intel do
-      url "https://github.com/yinnho/diting/releases/download/v0.15.0/diting-0.15.0-x86_64-apple-darwin.tar.gz"
-      sha256 "a400026c608723c721fbdcf91f1da2b4ba2ab6cf4c8edcd4ee3d6dcfbf91050b"
+      url "https://github.com/yinnho/diting/releases/download/v0.16.0/diting-0.16.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d69c1dacefd7c7c951214e59beca2aa662bb5128c56a9fdf9de9efd7abfd85ad"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yinnho/diting/releases/download/v0.15.0/diting-0.15.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "cb2c61f8c6f27d53e139e1f7212428e885489866a9f555306da824c35ac305ca"
+      url "https://github.com/yinnho/diting/releases/download/v0.16.0/diting-0.16.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "105b5bf14b852dd68beb1c80e51e51802d53ad5d4852b9f058111abcd8d9bb9d"
     end
     on_intel do
-      url "https://github.com/yinnho/diting/releases/download/v0.15.0/diting-0.15.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d4fb777afb78848d628fc73b8486b1b059043e301c4de716b8fa3ae43aface91"
+      url "https://github.com/yinnho/diting/releases/download/v0.16.0/diting-0.16.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0c76f93a2c247846e6310acc96f8df2572bef951f68b9e39fc46a248ff6e1700"
     end
   end
 
@@ -33,8 +33,11 @@ class Diting < Formula
 
   def caveats
     <<~EOS
-      Start the local Diting information engine (HTTP REST + CDP + native WebMCP):
+      Start the local Diting information engine (HTTP REST + CDP + Firecrawl v1/v2 + native WebMCP):
         DITING_BIND=127.0.0.1:8089 diting
+
+      Or start the built-in 15-tool MCP JSON-RPC 2.0 stdio server (zero Node.js):
+        diting mcp
 
       Check health & compiled capabilities:
         curl -sS http://127.0.0.1:8089/health
