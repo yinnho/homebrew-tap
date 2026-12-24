@@ -1,23 +1,23 @@
 class Diting < Formula
   desc "Single-binary Rust + V8 information engine for AI agents (no Chromium)"
   homepage "https://diting.aginx.net/"
-  version "0.18.2"
+  version "0.18.4"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/yinnho/diting/releases/download/v0.18.2/diting-0.18.2-aarch64-apple-darwin.tar.gz"
-    sha256 "e61bdd124b0b47c21931d107cee360bfab52739406ee7f310fdc90dfdb78e9fd"
+    url "https://github.com/yinnho/diting/releases/download/v0.18.4/diting-0.18.4-aarch64-apple-darwin.tar.gz"
+    sha256 "8bc83a63b98761fa692027bbccf9a39760520a3a4ad7ec77e35dc1f77a8290cd"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yinnho/diting/releases/download/v0.18.2/diting-0.18.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5d6d1a1cec7fce126635e8910cafdd6585375fddcd675b86d011d28267dc9559"
+      url "https://github.com/yinnho/diting/releases/download/v0.18.4/diting-0.18.4-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "6d26be7948dae4a3eb08ce7d4a69ac9df1457cfb5e0f78fa015444dba0696e7f"
     end
     on_intel do
-      url "https://github.com/yinnho/diting/releases/download/v0.18.2/diting-0.18.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "28df059695a58535fb443c87dc46e2d6ab8305ffea5215270031c6a84dbf0738"
+      url "https://github.com/yinnho/diting/releases/download/v0.18.4/diting-0.18.4-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f0b8fe10e13dc6493ce5bb5e63ec15a911c71abb91094e5dc9f078f7ef43bf00"
     end
   end
 
@@ -31,7 +31,7 @@ class Diting < Formula
       Start the local Diting information engine (HTTP REST + CDP + Firecrawl v1/v2 + native WebMCP):
         DITING_BIND=127.0.0.1:8089 diting
 
-      Or start the built-in 15-tool MCP JSON-RPC 2.0 stdio server (zero Node.js):
+      Or start the built-in 16-tool MCP JSON-RPC 2.0 stdio server (zero Node.js):
         diting mcp
 
       Check health & compiled capabilities:
