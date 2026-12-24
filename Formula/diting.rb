@@ -1,23 +1,23 @@
 class Diting < Formula
   desc "Single-binary Rust + V8 information engine for AI agents (no Chromium)"
   homepage "https://diting.aginx.net/"
-  version "0.18.4"
+  version "0.18.5"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/yinnho/diting/releases/download/v0.18.4/diting-0.18.4-aarch64-apple-darwin.tar.gz"
-    sha256 "8bc83a63b98761fa692027bbccf9a39760520a3a4ad7ec77e35dc1f77a8290cd"
+    url "https://github.com/yinnho/diting/releases/download/v0.18.5/diting-0.18.5-aarch64-apple-darwin.tar.gz"
+    sha256 "7a65d96851b68c6db32970bbd9e766c8be2d8de82b34c801b63393d64a3f6b90"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yinnho/diting/releases/download/v0.18.4/diting-0.18.4-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6d26be7948dae4a3eb08ce7d4a69ac9df1457cfb5e0f78fa015444dba0696e7f"
+      url "https://github.com/yinnho/diting/releases/download/v0.18.5/diting-0.18.5-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "573cdfccce1d8fa4dc34783adddb6cad8491d513dd7618cb13fc1e1698ebf3a8"
     end
     on_intel do
-      url "https://github.com/yinnho/diting/releases/download/v0.18.4/diting-0.18.4-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f0b8fe10e13dc6493ce5bb5e63ec15a911c71abb91094e5dc9f078f7ef43bf00"
+      url "https://github.com/yinnho/diting/releases/download/v0.18.5/diting-0.18.5-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8dad38e24907078f7610ef96e22bf46bb70311ef79c178aff202f3c09fc77ccc"
     end
   end
 
@@ -31,7 +31,8 @@ class Diting < Formula
       Start the local Diting information engine (HTTP REST + CDP + Firecrawl v1/v2 + native WebMCP):
         DITING_BIND=127.0.0.1:8089 diting
 
-      Or start the built-in 16-tool MCP JSON-RPC 2.0 stdio server (zero Node.js):
+      Or wire the built-in 16-tool MCP JSON-RPC 2.0 stdio server into your coding agent (zero Node.js):
+        diting setup claude-code   # also: cursor, opencode, codex, windsurf, vscode, claude-desktop
         diting mcp
 
       Check health & compiled capabilities:
