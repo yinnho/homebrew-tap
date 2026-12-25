@@ -1,23 +1,23 @@
 class Diting < Formula
   desc "Single-binary Rust + V8 information engine for AI agents (no Chromium)"
   homepage "https://diting.aginx.net/"
-  version "0.18.5"
+  version "0.19.0"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/yinnho/diting/releases/download/v0.18.5/diting-0.18.5-aarch64-apple-darwin.tar.gz"
-    sha256 "7a65d96851b68c6db32970bbd9e766c8be2d8de82b34c801b63393d64a3f6b90"
+    url "https://github.com/yinnho/diting/releases/download/v0.19.0/diting-0.19.0-aarch64-apple-darwin.tar.gz"
+    sha256 "ab75592afd592b408525190aff72abf8297e36300f079e2cf9b284ac6da85f5b"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yinnho/diting/releases/download/v0.18.5/diting-0.18.5-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "573cdfccce1d8fa4dc34783adddb6cad8491d513dd7618cb13fc1e1698ebf3a8"
+      url "https://github.com/yinnho/diting/releases/download/v0.19.0/diting-0.19.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "0fd9ff72c2679559155162b7cdd847fd8eda86104b8898c0f83b195754f6a4eb"
     end
     on_intel do
-      url "https://github.com/yinnho/diting/releases/download/v0.18.5/diting-0.18.5-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8dad38e24907078f7610ef96e22bf46bb70311ef79c178aff202f3c09fc77ccc"
+      url "https://github.com/yinnho/diting/releases/download/v0.19.0/diting-0.19.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1e2937c973948fd8bc6201536b746f09d29f9f80848ed837a67270ecd2731c53"
     end
   end
 
